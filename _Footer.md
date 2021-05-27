@@ -1,3 +1,3 @@
-Proyecto Integrado _Nombre del Proyecto_ de _Curso_ del [IES Gran Capitan](https://informatica.iesgrancapitan.org) 
-- [@username1](http://www.github.com/username1)
-- [@username2](http://www.github.com/username2)
+Proyecto Integrado Convivencia en Shikoba de 2020/2021 del [IES Gran Capitan](https://informatica.iesgrancapitan.org) 
+- [@rnicar245](https://github.com/rnicar245)  
+- [@pxblx](https://github.com/pxblx)

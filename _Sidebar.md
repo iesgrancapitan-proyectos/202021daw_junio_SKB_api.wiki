@@ -1,6 +1,5 @@
-## Índice de la wiki
+## Índice de la Wiki
 
 1. [Inicio](Home)
-2. [Documentación del Proyecto](Doc_PI)
-3. [Manual de Despliegue](Manual_Despliegue)
-4. [Manual de Usuario](Manual_Usuario)
+2. [Documentación del proyecto](Doc_PI)
+3. [Manual de despliegue](Manual_Despliegue)

@@ -1,11 +1,9 @@
 # Módulo de Proyecto Integrado
-## Proyecto: _Título_
-### Curso <20xx/20xx>
+## Proyecto: Convivencia en Shikoba
+### Curso <2020/2021>
 
-### _Nombre del alumno 1 - Curso_
-### _Nombre del alumno 2 - Curso_
-
----
+### Rafael Jesús Nieto Cardador - 2º Desarrollo de Aplicaciones Web
+### Pablo Murillo Ávila - 2º Desarrollo de Aplicaciones Web
 
 ## Índice de contenido
 
@@ -23,10 +21,10 @@
    1. Herramientas hardware
    2. Herramientas software
    3. Personal
-   4.  Presupuesto
+   4. Presupuesto
 8. [Conclusiones](8Doc_Conclusiones)
    1. Grado de consecución de objetivos
    2. Problemas encontrados
-   3.  Futuras mejoras
+   3. Futuras mejoras
 9. [Referencias / bibliografía](9Doc_Referencias_Bibliografia)
 10. [Anexos](10Doc_Anexos)
