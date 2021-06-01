@@ -39,24 +39,15 @@ Para el desarrollo del Frontend, mediante el cual los profesores podrán llevar 
 
 ## Desarrollo de una Aplicación Web Progresiva (PWA)
 
-Para el desarrollo de la aplicación web progresiva (o PWA), lo primero que hacemos es activar el módulo **pwa**, imprescindible para crear la aplicación.
-
-Después, instalamos **firebase-tools**, un paquete de herramientas que nos permite que la aplicación interactúe con los servicios de Firebase.
-
-Elegimos la cuenta de Google con la que está asociada el proyecto de Firebase.
-
-Iniciamos sesión en Firebase y lo iniciamos.
-
-Seleccionamos las características de Firebase que queremos instalar en el proyecto. En este caso solamente queremos el Hosting.
-
-Elegimos el directorio donde se encuentran los archivos públicos de la aplicación.
-
-Le decimos que la aplicación es de una sola página para que redirija todas las urls al index.
-
-Reconstruimos el proyecto para aplicar los cambios.
-
-Nos tenemos que asegurar de que la ruta del directorio público que hemos definido está configurado correctamente en el archivo **firebase.json**.
-
-Por último, lanzamos el siguiente comando para realizar la implementación en el proyecto.
-
-Al ejecutarla desde el navegador del móvil, nos aparecerá una notificación para sugerirnos si queremos añadir la aplicación a la pantalla de inicio. Aceptamos y ya tenemos la aplicación web funcionando como PWA.
+Para el desarrollo de la aplicación web progresiva (o PWA) seguimos los siguientes pasos:
+- Lo primero que hacemos es activar el módulo **pwa**, imprescindible para crear la aplicación.
+- Después, instalamos **firebase-tools**, un paquete de herramientas que nos permite que la aplicación interactúe con los servicios de Firebase.
+- Elegimos la cuenta de Google con la que está asociada el proyecto de Firebase.
+- Iniciamos sesión en Firebase y lo iniciamos.
+- Seleccionamos las características de Firebase que queremos instalar en el proyecto. En este caso solamente queremos el Hosting.
+- Elegimos el directorio donde se encuentran los archivos públicos de la aplicación.
+- Le decimos que la aplicación es de una sola página para que redirija todas las urls al index.
+- Reconstruimos el proyecto para aplicar los cambios.
+- Nos tenemos que asegurar de que la ruta del directorio público que hemos definido está configurado correctamente en el archivo **firebase.json**.
+- Por último, lanzamos el siguiente comando para realizar la implementación en el proyecto.
+- Al ejecutarla desde el navegador del móvil, nos aparecerá una notificación para sugerirnos si queremos añadir la aplicación a la pantalla de inicio. Aceptamos y ya tenemos la aplicación web funcionando como PWA.
