@@ -1,6 +1,6 @@
 # Módulo de Proyecto Integrado
 ## Proyecto: Convivencia en Shikoba
-### Curso <2020/2021>
+### Curso 2020/2021
 
 ### Rafael Jesús Nieto Cardador - 2º Desarrollo de Aplicaciones Web
 ### Pablo Murillo Ávila - 2º Desarrollo de Aplicaciones Web
