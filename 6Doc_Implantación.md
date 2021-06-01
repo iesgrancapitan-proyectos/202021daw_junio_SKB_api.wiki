@@ -10,39 +10,38 @@ Posteriormente cargamos también el backend para probarlo, hecho en Symfony, con
 
 ## Creación de nuevas tablas en la base de datos
 
-Para introducir las nuevas funcionalidades a la aplicación se crean las siguientes tablas en la base de datos:
-- Tabla cotutorias, para relacionar a los alumnos cotutelados con sus profesores cotutores.
-- Tabla alumno_cotutoria, para almacenar el seguimiento que los profesores hagan sobre cada alumno. Esta tabla incluye además dos marcas temporales para tener un mayor control sobre los registros, created_at (fecha y hora en la que se crea el registro) y updated_at (fecha y hora en la que se actualizó el registro por última vez)
-- Tabla materias, para guardar la lista de materias que se utilizan al realizar el seguimiento de los alumnos.
-- Tabla actitud, para guardar los diferentes valores que podría tomar.
-- Tabla comportamiento, para guardar los diferentes valores que podría tomar.
+Para introducir las nuevas funcionalidades a la aplicación se crean las siguientes **tablas** en la base de datos:
+- Tabla **cotutorias**, para relacionar a los alumnos cotutelados con sus profesores cotutores.
+- Tabla **alumno_cotutoria**, para almacenar el seguimiento que los profesores hagan sobre cada alumno. Esta tabla incluye además dos **marcas temporales** para tener un mayor control sobre los registros, created_at (fecha y hora en la que se crea el registro) y updated_at (fecha y hora en la que se actualizó el registro por última vez)
+- Tabla **materias**, para guardar la lista de materias que se utilizan al realizar el seguimiento de los alumnos.
+- Tabla **actitud**, para guardar los diferentes valores que podría tomar.
+- Tabla **comportamiento**, para guardar los diferentes valores que podría tomar.
 
 ## Instalación de Slim y creación de la API
 
-Para crear la nueva API, generamos un nuevo proyecto con Composer. Para ello, empezamos instalando Slim siguiendo los pasos de este tutorial. Slim es un framework de PHP que permite crear APIs de forma rápida y sencilla. También, desde Slim utilizaremos Eloquent, el ORM que incluye Laravel, para manejar de forma fácil y sencilla los procesos correspondientes al manejo de la base de datos.
+Para crear la nueva API, generamos un nuevo proyecto con **Composer**. Para ello, empezamos instalando **Slim** siguiendo los pasos de este tutorial. Slim es un framework de PHP que permite crear APIs de forma rápida y sencilla. También, desde Slim utilizaremos **Eloquent**, el ORM que incluye Laravel, para manejar de forma fácil y sencilla los procesos correspondientes al manejo de la base de datos.
 
-Es necesario que Apache tenga activado el módulo mod_rewrite y los archivos .htaccess para que todo funcione correctamente. También debe tener activado el módulo mod_ssl y activar el HTTPS en el servidor web para que la aplicación Angular funcione correctamente y se pueda crear la aplicación web progresiva (PWA).
+Es necesario que Apache tenga activado el módulo **mod_rewrite** y los **archivos .htaccess** para que todo funcione correctamente. También debe tener activado el módulo **mod_ssl** y activar el HTTPS en el servidor web para que la aplicación Angular funcione correctamente y se pueda crear la aplicación web progresiva (PWA).
 
-Creamos los Domain (equivalentes a entidades en Symfony) para Alumno, Cotutoria, CotutoriaAlumno, Materia y Profesor. Cada uno de ellos con su Data, su Repository y su Service.
+Creamos los **Domain** (equivalentes a entidades en Symfony) para Alumno, Cotutoria, CotutoriaAlumno, Materia y Profesor. Cada uno de ellos con su Data, su Repository y su Service.
 
-La clase Data es la que contiene el nombre de la tabla a la que pertenece el Dominio y sus relaciones con el resto de dominios.
+La clase **Data** es la que contiene el nombre de la tabla a la que pertenece el Dominio y sus relaciones con el resto de dominios.
 
-La clase Repository es la que contiene la relación de consultas que pueden hacerse a la tabla. Las consultas de lectura estarían en una clase de tipo Reader y las de escritura dentro de una Creator.
+La clase **Repository** es la que contiene la relación de consultas que pueden hacerse a la tabla. Las consultas de lectura estarían en una clase de tipo Reader y las de escritura dentro de una Creator.
 
-La clase Service es la que contiene los métodos a los que se podrá acceder desde el Action que contenga la ruta. Al igual que el Repository, puede ser de tipo Reader o Creator.
+La clase **Service** es la que contiene los métodos a los que se podrá acceder desde el Action que contenga la ruta. Al igual que el Repository, puede ser de tipo Reader o Creator.
 
-Finalmente, para cada ruta hay que crear un Action, que es el encargado de dar respuesta a la solicitud relacionada con la ruta y de devolver el resultado que corresponda.
-
+Finalmente, para cada ruta hay que crear un **Action**, que es el encargado de dar respuesta a la solicitud relacionada con la ruta y de devolver el resultado que corresponda.
 
 ## Desarrollo del frontend
 
-Para el desarrollo del Frontend, mediante el cual los profesores podrán llevar el control de las cotutorías, utilizamos el framework de JavaScript Angular. Este framework está creado por Google y está destinado a facilitar la creación de aplicaciones de una sola página. Para el desarrollo se utiliza el lenguaje TypeScript. Una de sus grandes ventajas son los componentes web, porciones de código que es posible reutilizar en otros proyectos de Angular, lo que permite un desarrollo mucho más rápido.
+Para el desarrollo del Frontend, mediante el cual los profesores podrán llevar el control de las cotutorías, utilizamos el framework de JavaScript **Angular**. Este framework está creado por Google y está destinado a facilitar la creación de aplicaciones de una sola página. Para el desarrollo se utiliza el lenguaje TypeScript. Una de sus grandes ventajas son los **componentes web**, porciones de código que es posible reutilizar en otros proyectos de Angular, lo que permite un desarrollo mucho más rápido.
 
 ## Desarrollo de una Aplicación Web Progresiva (PWA)
 
-Para el desarrollo de la aplicación web progresiva (o PWA), lo primero que hacemos es activar el módulo pwa, imprescindible para crear la aplicación.
+Para el desarrollo de la aplicación web progresiva (o PWA), lo primero que hacemos es activar el módulo **pwa**, imprescindible para crear la aplicación.
 
-Después, instalamos firebase-tools, un paquete de herramientas que nos permite que la aplicación interactúe con los servicios de Firebase.
+Después, instalamos **firebase-tools**, un paquete de herramientas que nos permite que la aplicación interactúe con los servicios de Firebase.
 
 Elegimos la cuenta de Google con la que está asociada el proyecto de Firebase.
 
@@ -56,7 +55,7 @@ Le decimos que la aplicación es de una sola página para que redirija todas las
 
 Reconstruimos el proyecto para aplicar los cambios.
 
-Nos tenemos que asegurar de que la ruta del directorio público que hemos definido está configurado correctamente en el archivo firebase.json.
+Nos tenemos que asegurar de que la ruta del directorio público que hemos definido está configurado correctamente en el archivo **firebase.json**.
 
 Por último, lanzamos el siguiente comando para realizar la implementación en el proyecto.
 
