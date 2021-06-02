@@ -1,4 +1,4 @@
-## Manual de Despliegue
+## Manual de despliegue
 Para desplegar la API se necesita un servidor web (por ejemplo **Apache**) y **Composer**. Para instalar las dependencias del proyecto se utiliza el siguiente comando desde el directorio raíz:
 ```
 composer install
