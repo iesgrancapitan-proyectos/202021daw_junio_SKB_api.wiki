@@ -20,8 +20,6 @@
 7. [Recursos](7Doc_Recursos)
    1. Herramientas hardware
    2. Herramientas software
-   3. Personal
-   4. Presupuesto
 8. [Conclusiones](8Doc_Conclusiones)
    1. Grado de consecución de objetivos
    2. Problemas encontrados
