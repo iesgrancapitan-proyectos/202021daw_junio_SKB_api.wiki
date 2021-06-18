@@ -33,9 +33,9 @@ La clase **Service** es la que contiene los métodos a los que se podrá acceder
 
 Finalmente, para cada ruta hay que crear un **Action**, que es el encargado de dar respuesta a la solicitud relacionada con la ruta y de devolver el resultado que corresponda.
 
-## Desarrollo del frontend
+## Desarrollo de la aplicación web
 
-Para el desarrollo del Frontend, mediante el cual los profesores podrán llevar el control de las cotutorías, utilizamos el framework de JavaScript **Angular**. Este framework está creado por Google y está destinado a facilitar la creación de aplicaciones de una sola página. Para el desarrollo se utiliza el lenguaje TypeScript. Una de sus grandes ventajas son los **componentes web**, porciones de código que es posible reutilizar en otros proyectos de Angular, lo que permite un desarrollo mucho más rápido.
+Para el desarrollo de la aplicación web, mediante la cual los profesores podrán llevar el control de las cotutorías, utilizamos el framework de JavaScript **Angular**. Este framework está creado por Google y está destinado a facilitar la creación de aplicaciones de una sola página. Para el desarrollo se utiliza el lenguaje TypeScript. Una de sus grandes ventajas son los **componentes web**, porciones de código que es posible reutilizar en otros proyectos de Angular, lo que permite un desarrollo mucho más rápido.
 
 ## Desarrollo de una Aplicación Web Progresiva (PWA)
 
