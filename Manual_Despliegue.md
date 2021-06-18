@@ -1,13 +1,22 @@
 ## Manual de despliegue
-Para desplegar la API se necesita un servidor web (por ejemplo **Apache**) y **Composer**. Para instalar las dependencias del proyecto se utiliza el siguiente comando desde el directorio raíz:
+### API
+Para el despliegue de la API hay que seguir los siguientes pasos:
+* Se necesita instalar **Apache**, **PHP**, **Composer** y **MySQL** (con la base de datos de Shikoba).
+* Apache tiene que tener activados el módulo **mod_rewrite** y los archivos **.htaccess**.
+* Para desplegar la base de datos se utiliza el archivo **shikoba.sql**.
+* Para instalar todas las dependencias del proyecto se utiliza el siguiente comando desde el directorio raíz de la API:
 ```
 composer install
 ```
-Para desplegar el frontend es necesario tener instalados **Node.js** y **Angular**. Se utiliza el siguiente comando desde el directorio raíz:
+
+### Aplicación web (frontend)
+Para desplegar la aplicación web es necesario seguir los siguientes pasos:
+* Tener instalados **Node.js** y **Angular**.
+* Utilizar el siguiente comando desde el directorio raíz:
 ```
 npm install
 ```
-Y después, desde el directorio dist/proyectoShikoba:
+* Después, desde el directorio dist/proyectoShikoba lanzamos el servidor web:
 ```
 http-server
 ```
