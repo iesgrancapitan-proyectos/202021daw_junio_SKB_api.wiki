@@ -1,10 +1,10 @@
-### 5.1. Diseño general
+## 5.1. Diseño general
 La solución propuesta es desarrollar una aplicación web con **Angular**, que incluya las funcionalidades de gestión de partes y de cotutorías, que sea progresiva y que permita la autenticación mediante las cuentas de correo corporativas del centro.
 
 El acceso a los datos desde la aplicación se llevará a cabo mediante una API desarrollada con **Slim**.
 
-### 5.2. Diseño detallado
-#### Instalación del proyecto base
+## 5.2. Diseño detallado
+### Instalación del proyecto base
 
 Para la instalación del proyecto base utilizamos un **servidor de pruebas** con Ubuntu Server 18.04. Instalamos un servidor web Apache, una base de datos MySQL, PHP, phpMyAdmin y Composer, todos en sus versiones más recientes.
 
@@ -14,7 +14,7 @@ Lo primero que hacemos es crear una nueva base de datos en MySQL, llamada **conv
 
 Posteriormente cargamos también el backend para probarlo, hecho en Symfony, con el que actualmente se pueden crear noticias y publicarlas. Lo instalamos con composer, con el comando **composer install**, para que descargue todas las dependencias. Luego lo lanzamos con el comando **php bin/console server:run.
 
-#### Creación de nuevas tablas en la base de datos
+### Creación de nuevas tablas en la base de datos
 
 Para introducir las nuevas funcionalidades a la aplicación se crean las siguientes **tablas** en la base de datos:
 - Tabla **cotutorias**, para relacionar a los alumnos cotutelados con sus profesores cotutores.
@@ -23,7 +23,7 @@ Para introducir las nuevas funcionalidades a la aplicación se crean las siguien
 - Tabla **actitud**, para guardar los diferentes valores que podría tomar.
 - Tabla **comportamiento**, para guardar los diferentes valores que podría tomar.
 
-#### Instalación de Slim y creación de la API
+### Instalación de Slim y creación de la API
 
 Para crear la nueva API, generamos un nuevo proyecto con **Composer**. Para ello, empezamos instalando **Slim** siguiendo los pasos de este tutorial. Slim es un framework de PHP que permite crear APIs de forma rápida y sencilla. También, desde Slim utilizaremos **Eloquent**, el ORM que incluye Laravel, para manejar de forma fácil y sencilla los procesos correspondientes al manejo de la base de datos.
 
@@ -39,11 +39,11 @@ La clase **Service** es la que contiene los métodos a los que se podrá acceder
 
 Finalmente, para cada ruta hay que crear un **Action**, que es el encargado de dar respuesta a la solicitud relacionada con la ruta y de devolver el resultado que corresponda.
 
-## Desarrollo de la aplicación web
+### Desarrollo de la aplicación web
 
 Para el desarrollo de la aplicación web, mediante la cual los profesores podrán llevar el control de las cotutorías, utilizamos el framework de JavaScript **Angular**. Este framework está creado por Google y está destinado a facilitar la creación de aplicaciones de una sola página. Para el desarrollo se utiliza el lenguaje TypeScript. Una de sus grandes ventajas son los **componentes web**, porciones de código que es posible reutilizar en otros proyectos de Angular, lo que permite un desarrollo mucho más rápido.
 
-#### Desarrollo de una Aplicación Web Progresiva (PWA)
+### Desarrollo de una Aplicación Web Progresiva (PWA)
 
 Para el desarrollo de la aplicación web progresiva (o PWA) seguimos los siguientes pasos:
 - Lo primero que hacemos es activar el módulo **pwa**, imprescindible para crear la aplicación.
