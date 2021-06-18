@@ -1,5 +1,8 @@
-Para la automatización de todo este proceso, lo ideal sería que los profesores pudieran hacerlo todo desde una **aplicación web**. Esta aplicación también debería ser **progresiva**, es decir, que se pudiera instalar en un smartphone como una aplicación nativa, independientemente de la plataforma o sistema operativo que utilice.
+Los objetivos y requisitos de este proyecto son los siguientes:
 
-Para ello, se hará uso de dos frameworks de PHP: **Slim** y **Angular**. Slim para la creación de una API que se encargará de dar respuesta a las peticiones de datos y Angular para el desarrollo de la aplicación web.
-
-Todo esto lo implementaremos en un servidor Debian proporcionado por el instituto, en el que instalaremos Apache, MySQL, PHP, Node.JS y Angular, todos en sus versiones más recientes actualmente.
+* Diseñar una **aplicación web** para que el profesorado pueda llevar el control de los partes y las cotutorías.
+* Diseñar una **API** que permita a esta aplicación web comunicarse con la base de datos de Shikoba.
+* Modificar la **base de datos** de Shikoba, ya existente, para poder incluir las nuevas funcionalidades.
+* La aplicación web debe ser **progresiva**, es decir, que se pueda instalar en dispositivos móviles como si se tratara de una aplicación nativa, independientemente de la plataforma.
+* La **autenticación** en la aplicación web se debe poder hacer mediante los servicios de Google y los correos corporativos del centro.
+* Puesta en funcionamiento, tanto de la API como de la aplicación, en una **máquina virtual** proporcionada por el centro.
