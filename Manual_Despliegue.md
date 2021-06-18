@@ -3,7 +3,7 @@
 Para el despliegue de la API hay que seguir los siguientes pasos:
 * Se necesita instalar **Apache**, **PHP**, **Composer** y **MySQL** (con la base de datos de Shikoba).
 * Apache tiene que tener activados el módulo **mod_rewrite** y los archivos **.htaccess**.
-* Para desplegar la base de datos se utiliza el archivo **shikoba.sql**.
+* Para desplegar las tablas de la base de datos se utiliza el archivo **convivencia2.sql**.
 * Para instalar todas las dependencias del proyecto se utiliza el siguiente comando desde el directorio raíz de la API:
 ```
 composer install
