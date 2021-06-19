@@ -1,4 +1,3 @@
-## Implantación
 Para la implantación del proyecto en un entorno de pruebas hemos utilizado dos **servidores virtuales** proporcionados por el centro, uno para hospedar la API y otro para la aplicación web Angular, ambos con Ubuntu Server 18.04 LTS.
 
 ### Servidor para la API
