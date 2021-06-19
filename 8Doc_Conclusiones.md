@@ -1,7 +1,5 @@
 ### 8.1.- Grado de consecución de objetivos
-* **Diseñar una aplicación web para que el profesorado pueda llevar el control de los partes y las cotutorías.**
-
-Totalmente terminado.
+* **Diseñar una aplicación web para que el profesorado pueda llevar el control de los partes y las cotutorías.** Totalmente terminado.
 
 * **Diseñar una API que permita a esta aplicación web comunicarse con la base de datos de Shikoba.**
 
