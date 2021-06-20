@@ -20,6 +20,6 @@ Los problemas que hemos encontrado a lo largo del desarrollo han sido los siguie
 *
 
 ### 8.3.- Futuras mejoras
-Algunas de las posibles futuras mejoras que se podrían añadir al proyecto serían:
-* Que la API pudiera servir para acceder a los datos del resto de plataformas del centro, como son la intranet y Séneca.
+Algunas de las posibles futuras mejoras que se podrían añadir al proyecto son:
+* Que la API pueda servir para acceder a los datos del resto de plataformas del centro, como la Intranet y Séneca.
 * 
