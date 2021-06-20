@@ -16,5 +16,8 @@ independientemente de la plataforma.** Parcialmente realizado. Se ha conseguido 
 
 ### 8.2.- Problemas encontrados
 _Descripción de los principales problemas encontrados, las soluciones propuestas y la solución adoptada, justifcando su elección._
+
 ### 8.3.- Futuras mejoras
-_Posibilidades de ampliación o mejora del proyecto._
+Algunas de las posibles futuras mejoras que se podrían añadir al proyecto serían:
+* Que la API pudiera servir para acceder a los datos del resto de plataformas del centro, como son la intranet y Séneca.
+* 
