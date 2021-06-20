@@ -1,3 +1,5 @@
 El trabajo se reparte entre los dos responsables del proyecto, alumnos del CFGS de Desarrollo de Aplicaciones Web. Se utilizará un tablero de la herramienta **Trello** para llevar el control de todas las tareas pendientes y ya realizadas. Las tareas van pasando por tres fases: pendientes, en proceso y realizadas, y se van asignando a uno o a los dos responsables del proyecto.
 
 Las **reuniones** para la puesta en común de las nuevas ideas y del trabajo que se va haciendo se realizan de forma telemática mediante videoconferencias por Discord. En algunas ocasiones, también nos reunimos de forma presencial en el instituto.
+
+Para agilizar el proceso del desarrollo del proyecto, hemos decidido repartirnos las distintas tareas de forma que Pablo se encargaría del desarrollo de la API y la gestión del backend mientras que Rafael Jesús se encargaría del desarrollo de la aplicación en Angular.
