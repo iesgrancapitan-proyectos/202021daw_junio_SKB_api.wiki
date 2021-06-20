@@ -1,7 +1,7 @@
 ### 8.1.- Grado de consecución de objetivos
 El grado de consecución de los objetivos propuestos en un principio ha sido el siguiente:
 
-* **Diseñar una aplicación web para que el profesorado pueda llevar el control de los partes y las cotutorías.** Totalmente terminado.
+* **Diseñar una aplicación web para que el profesorado pueda llevar el control de los partes y las cotutorías.** Parcialmente realizado. La gestión de cotutorías funciona perfectamente, pero como la gestión de los partes es algo que ya se utiliza en la base de datos, necesitaríamos hacer uso de la base de datos oficial del instituto.
 
 * **Diseñar una API que permita a esta aplicación web comunicarse con la base de datos de Shikoba.** Totalmente terminado.
 
@@ -17,7 +17,7 @@ independientemente de la plataforma.** Parcialmente realizado. Se ha conseguido 
 ### 8.2.- Problemas encontrados
 Los problemas que hemos encontrado a lo largo del desarrollo han sido los siguientes:
 * No hemos podido implementar la aplicación en el servidor de pruebas del centro. Para que funcione la aplicación progresiva, el servidor necesita tener un certificado HTTPS válido. Encontramos una herramienta para generar certificados HTTPS gratuitos ([Certbot](https://certbot.eff.org/)), pero para generarlo es requisito indispensable que el servidor tenga acceso exterior por el puerto 80 y nuestro servidor tiene otro distinto.
-*
+
 
 ### 8.3.- Futuras mejoras
 Algunas de las posibles futuras mejoras que se podrían añadir al proyecto son:
