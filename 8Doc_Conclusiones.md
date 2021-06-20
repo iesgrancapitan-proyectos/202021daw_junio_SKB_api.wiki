@@ -15,11 +15,11 @@ independientemente de la plataforma.** Parcialmente realizado. Se ha conseguido 
 * **Puesta en funcionamiento, tanto de la API como de la aplicación, en una máquina virtual proporcionada por el centro.** Parcialmente realizado. La API está funcionando en el entorno de pruebas de los servidores del centro. La aplicación web, sin embargo, no ha sido posible implementarla correctamente, porque se necesitaría un certificado HTTPS válido para que todo funcionara correctamente.
 
 ### 8.2.- Problemas encontrados
-Los problemas que hemos encontrado a lo largo del desarrollo han sido los siguientes:
-* No hemos podido implementar la aplicación en el servidor de pruebas del centro. Para que funcione la aplicación progresiva, el servidor necesita tener un certificado HTTPS válido. Encontramos una herramienta para generar certificados HTTPS gratuitos ([Certbot](https://certbot.eff.org/)), pero para generarlo es requisito indispensable que el servidor tenga acceso exterior por el puerto 80 y nuestro servidor tiene otro distinto.
+No hemos podido implementar la aplicación en el servidor de pruebas del centro. Para que funcione la aplicación progresiva, el servidor necesita tener un certificado HTTPS válido. Encontramos una herramienta para generar certificados HTTPS gratuitos ([Certbot](https://certbot.eff.org/)), pero para generarlo es requisito indispensable que el servidor tenga acceso exterior por el puerto 80 y nuestro servidor tiene otro distinto.
 
 
 ### 8.3.- Futuras mejoras
 Algunas de las posibles futuras mejoras que se podrían añadir al proyecto son:
 * Que la API pueda servir para acceder a los datos del resto de plataformas del centro, como la Intranet y Séneca.
-* 
+* Incluir el resto de funciones de Shikoba.
+* Mejorar el diseño de la interfaz.
