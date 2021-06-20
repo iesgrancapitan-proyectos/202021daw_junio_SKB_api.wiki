@@ -1,4 +1,6 @@
 ### 8.1.- Grado de consecución de objetivos
+El grado de consecución de los objetivos propuestos en un principio ha sido el siguiente:
+
 * **Diseñar una aplicación web para que el profesorado pueda llevar el control de los partes y las cotutorías.** Totalmente terminado.
 
 * **Diseñar una API que permita a esta aplicación web comunicarse con la base de datos de Shikoba.** Totalmente terminado.
