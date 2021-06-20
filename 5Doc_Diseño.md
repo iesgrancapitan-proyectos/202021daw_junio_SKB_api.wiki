@@ -47,19 +47,15 @@ La aplicación está dividida en cuatro componentes y en dos servicios:
 - Componente cotutorias ("/cotutorias"): Es el componente encargado de la visualización de las indicaciones creadas por el resto de profesores sobre los alumnos que tienen al usuario asignado como su cotutor. Este componente muestra al usuario los alumnos de los que es cotutor. Al seleccionar uno de ellos, se mostrarán todas las indicaciones sobre ese alumno ordenadas por semana y por día de la semana.
 - Componente partes ("/partes"): Es el componente encargado de la creación de Partes, este componente muestra al usuario todos los alumnos disponibles. Al seleccionar uno de ellos, aparecerá un formulario para enviar un parte sobre ese estudiante a la base de datos.
 - Servicio api: Este servicio se encarga de almacenar las funciones relacionadas con la api para que el resto de componentes tengan acceso a ellas.
--Servicio auth: Este servicio se encarga de gestionar tanto las funciones del login como del logout de la aplicacion para que el resto de componentes tengan acceso a ellas.
+- Servicio auth: Este servicio se encarga de gestionar tanto las funciones del login como del logout de la aplicacion para que el resto de componentes tengan acceso a ellas.
 
 ### Desarrollo de una Aplicación Web Progresiva (PWA)
 
-Para el desarrollo de la aplicación web progresiva (o PWA) seguimos los siguientes pasos:
-- Lo primero que hacemos es activar el módulo **PWA** (@angular/pwa), imprescindible para crear la aplicación.
-- Después, instalamos **firebase-tools**, un paquete de herramientas que nos permite que la aplicación interactúe con los servicios de Firebase.
-- Elegimos la cuenta de Google con la que está asociada el proyecto de Firebase.
-- Iniciamos sesión en Firebase y lo iniciamos.
-- Seleccionamos las características de Firebase que queremos instalar en el proyecto. En este caso solamente queremos el Hosting.
-- Elegimos el directorio donde se encuentran los archivos públicos de la aplicación.
-- Le decimos que la aplicación es de una sola página para que redirija todas las urls al index.
-- Reconstruimos el proyecto para aplicar los cambios.
-- Nos tenemos que asegurar de que la ruta del directorio público que hemos definido está configurado correctamente en el archivo **firebase.json**.
-- Por último, lanzamos el siguiente comando para realizar la implementación en el proyecto.
-- Al ejecutarla desde el navegador del móvil, nos aparecerá una notificación para sugerirnos si queremos añadir la aplicación a la pantalla de inicio. Aceptamos y ya tenemos la aplicación web funcionando como PWA.
+Para que nuestra aplicación se considere PWA, se debe instalar el módulo @angular/pwa en nuestra proyecto y debe cumplir los siguientes requisitos:
+- Una conexión segura (HTTPS).
+- Manifiesto estándar. El sitio debe estar controlado por un manifiesto del W3C que determine la experiencia y el comportamiento de su PWA.
+- La aplicación debería ser capaz de funcionar independientemente de la red.
+- El sitio debe ser receptivo en tabletas y dispositivos móviles.
+- El sitio debería funcionar en varios navegadores (Chrome, Edge, Opera, etc...)
+- Cada página del sitio debe tener una URL única.
+
