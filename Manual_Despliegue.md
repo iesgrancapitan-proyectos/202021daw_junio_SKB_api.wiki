@@ -1,4 +1,4 @@
-## Manual de Despliegue
+# Manual de Despliegue
 ### API
 Para el despliegue de la API hay que seguir los siguientes pasos:
 * Se necesita instalar **Apache**, **PHP**, **Composer** y **MySQL** (con la base de datos de Shikoba).
