@@ -1,3 +1,3 @@
-Este proyecto surge de la idea de digitalizar el proceso de **gestión de las cotutorías y los partes** en el IES Gran Capitán.
-
-Su finalidad consiste en dar una solución al profesorado para que pueda llevar el control sobre sus alumnos cotutelados y a su vez, evaluar la actitud y el comportamiento de los alumnos a los que se les esté llevando un seguimiento por parte de un cotutor. Además, debe incluir también la gestión de partes, que actualmente se hace a través del backend de la herramienta **Shikoba**.
+Este proyecto es una ramificación de la plataforma del centro **Shikoba**. Está compuesto por dos bloques principales: 
+- Una Aplicación Web Progresiva realizada en **Angular**, instalable en dispositivos móviles y que permitirá la gestión de cotutorías del centro, además de la creación de partes disciplinarios.
+- Una API que recogerá información de la base de datos del instituto y pondrá a disposición de la aplicación **Angular** una serie de rutas para acceder a esta información.
