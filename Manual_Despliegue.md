@@ -11,12 +11,11 @@ composer install
 
 ### Aplicación web (frontend)
 Para desplegar la aplicación web es necesario seguir los siguientes pasos:
-* Tener instalados **Node.js** y **Angular**.
-* Utilizar el siguiente comando desde el directorio raíz:
+* Tener instalados **Node.js**, **npm* y **Angular**.
+* Utilizar el siguiente comando desde el directorio raíz (/shikoba/):
 ```
 npm install
 ```
-* Después, desde el directorio dist/proyectoShikoba lanzamos el servidor web:
+Tras instalar las dependencias, podrás desplegar un servidor local de pruebas con el siguiente comando:
 ```
-http-server
-```
+ng serve --open
