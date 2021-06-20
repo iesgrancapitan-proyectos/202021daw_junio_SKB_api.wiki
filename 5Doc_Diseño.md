@@ -1,7 +1,5 @@
 ## 5.1. Diseño general
-La solución propuesta es desarrollar una aplicación web con **Angular**, que incluya las funcionalidades de gestión de partes y de cotutorías, que sea progresiva y que permita la autenticación mediante las cuentas de correo corporativas del centro.
-
-El acceso a los datos desde la aplicación se llevará a cabo mediante una API desarrollada con **Slim**.
+La solución propuesta es desarrollar una API robusta con **Slim** que sea capaz de gestionar las rutas de acceso a la información a la que podrá acceder una aplicación web creada con **Angular**, la cual incluirá las funcionalidades de gestión de partes y de cotutorías, será una Aplicación Web Progresiva y permitirá la autenticación mediante las cuentas de correo corporativas del centro.
 
 ## 5.2. Diseño detallado
 ### Instalación del proyecto base
