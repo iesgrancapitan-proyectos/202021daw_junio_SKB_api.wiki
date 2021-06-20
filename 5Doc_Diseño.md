@@ -41,7 +41,13 @@ Finalmente, para cada ruta hay que crear un **Action**, que es el encargado de d
 
 Para el desarrollo de la aplicación web utilizamos el framework de JavaScript **Angular**. Este framework está creado por Google y está destinado a facilitar la creación de aplicaciones de una sola página. Para el desarrollo se utiliza el lenguaje TypeScript. Una de sus grandes ventajas son los **componentes web**, porciones de código que es posible reutilizar en otros proyectos de Angular, lo que permite un desarrollo mucho más rápido.
 
-La aplicación está dividida en cuatro componentes y en dos módulos.
+La aplicación está dividida en cuatro componentes y en dos servicios:
+- Componente xyz ("/home"): Es el componente base y el primero que verá el usuario al acceder a la aplicación. En él se encuentra el login.
+- Componente index ("/index"): Es el componente encargado de la creación de Indicaciones, este componente muestra al usuario los alumnos a los que se les ha asignado un cotutor. Al seleccionar uno de ellos, aparecerá un formulario para enviar una indicación sobre ese estudiante a la base de datos.
+- Componente cotutorias ("/cotutorias"): Es el componente encargado de la visualización de las indicaciones creadas por el resto de profesores sobre los alumnos que tienen al usuario asignado como su cotutor. Este componente muestra al usuario los alumnos de los que es cotutor. Al seleccionar uno de ellos, se mostrarán todas las indicaciones sobre ese alumno ordenadas por semana y por día de la semana.
+- Componente partes ("/partes"): Es el componente encargado de la creación de Partes, este componente muestra al usuario todos los alumnos disponibles. Al seleccionar uno de ellos, aparecerá un formulario para enviar un parte sobre ese estudiante a la base de datos.
+- Servicio api: Este servicio se encarga de almacenar las funciones relacionadas con la api para que el resto de componentes tengan acceso a ellas.
+-Servicio auth: Este servicio se encarga de gestionar tanto las funciones del login como del logout de la aplicacion para que el resto de componentes tengan acceso a ellas.
 
 ### Desarrollo de una Aplicación Web Progresiva (PWA)
 
