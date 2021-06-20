@@ -53,7 +53,7 @@ La aplicación está dividida en cuatro componentes y en dos servicios:
 
 Para que nuestra aplicación se considere PWA, se debe instalar el módulo @angular/pwa en nuestra proyecto y debe cumplir los siguientes requisitos:
 - Una conexión segura (HTTPS).
-- Manifiesto estándar. El sitio debe estar controlado por un manifiesto del W3C que determine la experiencia y el comportamiento de su PWA.
+- Manifiesto estándar. El sitio debe estar controlado por un manifiesto del W3C que determine la experiencia y el comportamiento de la aplicación.
 - La aplicación debería ser capaz de funcionar independientemente de la red.
 - El sitio debe ser receptivo en tabletas y dispositivos móviles.
 - El sitio debería funcionar en varios navegadores (Chrome, Edge, Opera, etc...)
