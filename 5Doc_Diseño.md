@@ -39,12 +39,14 @@ Finalmente, para cada ruta hay que crear un **Action**, que es el encargado de d
 
 ### Desarrollo de la aplicación web
 
-Para el desarrollo de la aplicación web, mediante la cual los profesores podrán llevar el control de las cotutorías, utilizamos el framework de JavaScript **Angular**. Este framework está creado por Google y está destinado a facilitar la creación de aplicaciones de una sola página. Para el desarrollo se utiliza el lenguaje TypeScript. Una de sus grandes ventajas son los **componentes web**, porciones de código que es posible reutilizar en otros proyectos de Angular, lo que permite un desarrollo mucho más rápido.
+Para el desarrollo de la aplicación web utilizamos el framework de JavaScript **Angular**. Este framework está creado por Google y está destinado a facilitar la creación de aplicaciones de una sola página. Para el desarrollo se utiliza el lenguaje TypeScript. Una de sus grandes ventajas son los **componentes web**, porciones de código que es posible reutilizar en otros proyectos de Angular, lo que permite un desarrollo mucho más rápido.
+
+La aplicación está dividida en cuatro componentes y en dos módulos.
 
 ### Desarrollo de una Aplicación Web Progresiva (PWA)
 
 Para el desarrollo de la aplicación web progresiva (o PWA) seguimos los siguientes pasos:
-- Lo primero que hacemos es activar el módulo **pwa**, imprescindible para crear la aplicación.
+- Lo primero que hacemos es activar el módulo **PWA** (@angular/pwa), imprescindible para crear la aplicación.
 - Después, instalamos **firebase-tools**, un paquete de herramientas que nos permite que la aplicación interactúe con los servicios de Firebase.
 - Elegimos la cuenta de Google con la que está asociada el proyecto de Firebase.
 - Iniciamos sesión en Firebase y lo iniciamos.
