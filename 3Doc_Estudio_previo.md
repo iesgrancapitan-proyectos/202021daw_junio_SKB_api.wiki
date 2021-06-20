@@ -6,5 +6,4 @@ Si bien la herramienta funciona correctamente y centraliza muchas de las tareas 
 
 El instituto ahora mismo dispone de tres fuentes de información principales: Intranet, Shikoba Y Seneca. Para facilitar el acceso a la información de estas tres fuentes, una de las mejores opciones sería la creación de una API que se encargue de gestionar toda esta información y proporcionar rutas que sean accesibles por cualquier aplicación del centro.
 
-Además, 
-La solución estudiada desde un principio ha sido la creación de una aplicación web orientada a dispositivos móviles, que incluya tanto la gestión de los partes como la gestión de las cotutorías de forma rápida y cómoda. Esta aplicación debe poder comunicarse con la base de datos de Shikoba y además, la autenticación tiene que hacerse mediante los servicios de Google y los correos corporativos del centro.
+Por otra parte, la idea de poder instalar nuestra aplicación en cualquier dispositivo independientemente del sistema operativo que use suena muy atractiva y eso es justo lo que nos permiten las Aplicaciones Web Progresivas o PWA, una solución basada en la web tradicional que todos conocemos, aunque incorpora algunas particularidades que la hacen parecerse a una app nativa para dispositivos móviles y tabletas.
