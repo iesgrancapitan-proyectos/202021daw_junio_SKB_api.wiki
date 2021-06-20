@@ -22,4 +22,4 @@ No hemos podido implementar la aplicación en el servidor de pruebas del centro.
 Algunas de las posibles futuras mejoras que se podrían añadir al proyecto son:
 * Que la API pueda servir para acceder a los datos del resto de plataformas del centro, como la Intranet y Séneca.
 * Incluir el resto de funciones de Shikoba.
-* Mejorar el diseño de la interfaz.
+* Mejorar el diseño de la interfaz para aumentar su adaptabilidad.
