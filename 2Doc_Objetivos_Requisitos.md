@@ -1,5 +1,5 @@
 Los objetivos y requisitos del proyecto, propuestos por el profesorado, son los siguientes:
-* Instalar slim (framework php) en su última versión para la el desarrollo de la API. 
+* Instalar Slim (framework PHP) en su última versión para la el desarrollo de la API. 
 * Creación de una máquina virtual para alojar el proyecto para test.
 * Configuración de la máquina para trabajar con https y que permita aplicaciones progresivas.
 * Creación de una **API** para el acceso a la base de datos desde slim.
