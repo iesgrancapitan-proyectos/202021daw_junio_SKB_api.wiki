@@ -10,4 +10,6 @@ Hemos utilizado las siguientes herramientas software:
 * Angular: Es un framework de código abierto desarrollado por Google para facilitar la creación y programación de aplicaciones web de una sola página, las webs SPA (Single Page Application).
 * Trello: Es un gestor de proyectos online que permite organizar ideas, tareas, imágenes o enlaces, entre otras cosas.
 * Slim, Apache, PHP, MySQL y Composer para desarrollar la API que permite a la aplicación acceder a los datos.
+* Postman e Imsomnia para hacer pruebas con las llamadas a la API.
+* Lighthouse: Es una extension de navegador que, entre otras cosas, crea un informe sobre el rendimiento de la página y si cumple con los estándares de PWA.
 * Servidores virtuales con Ubuntu Server 18.04 LTS.
