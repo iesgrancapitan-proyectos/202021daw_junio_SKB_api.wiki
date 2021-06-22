@@ -16,6 +16,15 @@ Para desplegar la aplicación web es necesario seguir los siguientes pasos:
 ```
 npm install
 ```
+Para configurar el acceso por email de google mediante firebase, es necesario seguir los siguientes pasos:
+* Crear un nuevo proyecto en la página web de Firebase con tu cuenta de google.
+* En la pestaña **Authentication**, en el apartado **Sign-in method**, habilitar la autenticación con google.
+* Presiona el icono del engranaje y dirígete a la pestaña **Configuración del proyecto**.
+* En la parte de abajo, encontrarás el apartado **Tus apps**, debes presionar el icono con el símbolo **</>**.
+* A continuación, te pedirá que introduzcas el nombre de la app. Tras introducirlo, aparecerá un trozo de código que 
+debes sustituir por el que ya existe en "/shikoba/src/environment/environment.ts"
+
 Tras instalar las dependencias, podrás desplegar un servidor local de pruebas con el siguiente comando:
 ```
 ng serve --open
+
