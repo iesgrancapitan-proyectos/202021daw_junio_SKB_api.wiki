@@ -27,4 +27,3 @@ debes sustituir por el que ya existe en "/shikoba/src/environment/environment.ts
 Tras instalar las dependencias, podrás desplegar un servidor local de pruebas con el siguiente comando:
 ```
 ng serve --open
-
